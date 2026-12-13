@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Document Question Answering System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Document Question Answering System</h1>
+  <p>Rule-based knowledge base with forward chaining. No NLP, no RAG. Built by Vanditha R Gowda.</p>
+
+  <div class="row">
+    <input id="q" aria-label="Question" placeholder="Ask about the document">
+    <button id="go">Ask</button>
+  </div>
+  <div id="ex"></div>
+  <p id="st"></p>
+  <div id="out" aria-live="polite"></div>
+
+  <details>
+    <summary>View or change the document</summary>
+    <textarea id="doc"></textarea>
+    <button id="build">Build knowledge base</button>
+  </details>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
